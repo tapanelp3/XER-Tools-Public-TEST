@@ -6,7 +6,7 @@ Version:  2.2b
 
 Date:     09 Nov 2025
 
-Web Site: [XER Tools](https://github.com/DGH2112/|XER-Tools-Public-)
+Web Site: [XER Tools](https://github.com/DGH2112/XER-Tools-Public-)
 
 ## XER Tools End User License Agreement
 
